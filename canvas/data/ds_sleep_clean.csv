@@ -1,0 +1,374 @@
+Person ID,Gender,outlier,Occupation,Sleep Disorder,Age,Sleep Duration,Quality of Sleep,Physical Activity Level,Stress Level,Daily Steps
+1,Male,N,Software Engineer,None,27,-1.297,-1.096,-0.823,0.344,-1.61714
+2,Male,N,Doctor,None,28,-1.171,-1.096,0.042,1.474,1.96778
+3,Male,N,Doctor,None,28,-1.171,-1.096,0.042,1.474,1.96778
+4,Male,N,Sales Representative,Sleep Apnea,28,-1.549,-2.771,-1.399,1.474,-2.35885
+5,Male,N,Sales Representative,Sleep Apnea,28,-1.549,-2.771,-1.399,1.474,-2.35885
+6,Male,N,Software Engineer,Insomnia,28,-1.549,-2.771,-1.399,1.474,-2.35885
+7,Male,N,Teacher,Insomnia,29,-1.045,-1.096,-0.919,0.909,-2.04980
+8,Male,N,Doctor,None,29,0.845,-0.258,0.763,0.344,0.73160
+9,Male,N,Doctor,None,29,0.845,-0.258,0.763,0.344,0.73160
+10,Male,N,Doctor,None,29,0.845,-0.258,0.763,0.344,0.73160
+11,Male,N,Doctor,None,29,-1.297,-1.096,-1.399,1.474,0.73160
+12,Male,N,Doctor,None,29,0.845,-0.258,0.763,0.344,0.73160
+13,Male,N,Doctor,None,29,-1.297,-1.096,-1.399,1.474,0.73160
+14,Male,N,Doctor,None,29,-1.423,-1.096,-1.399,1.474,0.73160
+15,Male,N,Doctor,None,29,-1.423,-1.096,-1.399,1.474,0.73160
+16,Male,N,Doctor,None,29,-1.423,-1.096,-1.399,1.474,0.73160
+17,Female,N,Nurse,Sleep Apnea,29,-0.793,-1.934,-0.919,0.909,-1.74076
+18,Male,N,Doctor,Sleep Apnea,29,-1.423,-1.096,-1.399,1.474,0.73160
+19,Female,N,Nurse,Insomnia,29,-0.793,-1.934,-0.919,0.909,-1.74076
+20,Male,N,Doctor,None,30,0.593,-0.258,0.763,0.344,0.73160
+21,Male,N,Doctor,None,30,0.719,-0.258,0.763,0.344,0.73160
+22,Male,N,Doctor,None,30,0.719,-0.258,0.763,0.344,0.73160
+23,Male,N,Doctor,None,30,0.719,-0.258,0.763,0.344,0.73160
+24,Male,N,Doctor,None,30,0.719,-0.258,0.763,0.344,0.73160
+25,Male,N,Doctor,None,30,0.845,-0.258,0.763,0.344,0.73160
+26,Male,N,Doctor,None,30,0.971,-0.258,0.763,0.344,0.73160
+27,Male,N,Doctor,None,30,0.845,-0.258,0.763,0.344,0.73160
+28,Male,N,Doctor,None,30,0.971,-0.258,0.763,0.344,0.73160
+29,Male,N,Doctor,None,30,0.971,-0.258,0.763,0.344,0.73160
+30,Male,N,Doctor,None,30,0.971,-0.258,0.763,0.344,0.73160
+31,Female,N,Nurse,Sleep Apnea,30,-0.919,-1.934,-1.159,0.909,-1.67895
+32,Female,N,Nurse,Insomnia,30,-0.919,-1.934,-1.159,0.909,-1.67895
+33,Female,N,Nurse,None,31,0.971,0.579,0.763,-0.786,-0.01011
+34,Male,N,Doctor,None,31,-1.297,-1.096,-1.399,1.474,-1.12267
+35,Male,N,Doctor,None,31,0.719,-0.258,0.763,0.344,0.73160
+36,Male,N,Doctor,None,31,-1.297,-1.096,-1.399,1.474,-1.12267
+37,Male,N,Doctor,None,31,-1.297,-1.096,-1.399,1.474,-1.12267
+38,Male,N,Doctor,None,31,0.593,-0.258,0.763,0.344,0.73160
+39,Male,N,Doctor,None,31,0.593,-0.258,0.763,0.344,0.73160
+40,Male,N,Doctor,None,31,0.593,-0.258,0.763,0.344,0.73160
+41,Male,N,Doctor,None,31,0.719,-0.258,0.763,0.344,0.73160
+42,Male,N,Doctor,None,31,0.719,-0.258,0.763,0.344,0.73160
+43,Male,N,Doctor,None,31,0.719,-0.258,0.763,0.344,0.73160
+44,Male,N,Doctor,None,31,0.845,-0.258,0.763,0.344,0.73160
+45,Male,N,Doctor,None,31,0.719,-0.258,0.763,0.344,0.73160
+46,Male,N,Doctor,None,31,0.845,-0.258,0.763,0.344,0.73160
+47,Male,N,Doctor,None,31,0.719,-0.258,0.763,0.344,0.73160
+48,Male,N,Doctor,None,31,0.845,-0.258,0.763,0.344,0.73160
+49,Male,N,Doctor,None,31,0.719,-0.258,0.763,0.344,0.73160
+50,Male,N,Doctor,Sleep Apnea,31,0.719,-0.258,0.763,0.344,0.73160
+51,Male,N,Engineer,None,32,0.467,0.579,-0.679,-1.351,0.73160
+52,Male,N,Engineer,None,32,0.467,0.579,-0.679,-1.351,0.73160
+53,Male,N,Doctor,None,32,-1.423,-1.096,-1.399,1.474,-1.12267
+54,Male,N,Doctor,None,32,0.593,-0.258,0.763,0.344,0.73160
+55,Male,N,Doctor,None,32,-1.423,-1.096,-1.399,1.474,-1.12267
+56,Male,N,Doctor,None,32,-1.423,-1.096,-1.399,1.474,-1.12267
+57,Male,N,Doctor,None,32,0.719,-0.258,0.763,0.344,0.73160
+58,Male,N,Doctor,None,32,-1.423,-1.096,-1.399,1.474,-1.12267
+59,Male,N,Doctor,None,32,-1.423,-1.096,-1.399,1.474,-1.12267
+60,Male,N,Doctor,None,32,0.719,-0.258,0.763,0.344,0.73160
+61,Male,N,Doctor,None,32,-1.423,-1.096,-1.399,1.474,-1.12267
+62,Male,N,Doctor,None,32,-1.423,-1.096,-1.399,1.474,-1.12267
+63,Male,N,Doctor,None,32,-1.171,-1.096,-1.399,1.474,-1.12267
+64,Male,N,Doctor,None,32,-1.171,-1.096,-1.399,1.474,-1.12267
+65,Male,N,Doctor,None,32,-1.171,-1.096,-1.399,1.474,-1.12267
+66,Male,N,Doctor,None,32,-1.171,-1.096,-1.399,1.474,-1.12267
+67,Male,N,Accountant,None,32,0.089,0.579,-0.439,0.344,0.11351
+68,Male,N,Doctor,Insomnia,33,-1.423,-1.096,-1.399,1.474,-1.12267
+69,Female,N,Scientist,None,33,-1.171,-1.096,-0.439,0.344,-0.81362
+70,Female,N,Scientist,None,33,-1.171,-1.096,-0.439,0.344,-0.81362
+71,Male,N,Doctor,None,33,-1.297,-1.096,-1.399,1.474,-1.12267
+72,Male,N,Doctor,None,33,-1.297,-1.096,-1.399,1.474,-1.12267
+73,Male,N,Doctor,None,33,-1.297,-1.096,-1.399,1.474,-1.12267
+74,Male,N,Doctor,None,33,-1.297,-1.096,-1.399,1.474,-1.12267
+75,Male,N,Doctor,None,33,-1.423,-1.096,-1.399,1.474,-1.12267
+76,Male,N,Doctor,None,33,-1.423,-1.096,-1.399,1.474,-1.12267
+77,Male,N,Doctor,None,33,-1.423,-1.096,-1.399,1.474,-1.12267
+78,Male,N,Doctor,None,33,-1.423,-1.096,-1.399,1.474,-1.12267
+79,Male,N,Doctor,None,33,-1.423,-1.096,-1.399,1.474,-1.12267
+80,Male,N,Doctor,None,33,-1.423,-1.096,-1.399,1.474,-1.12267
+81,Female,N,Scientist,Sleep Apnea,34,-1.675,-2.771,-1.303,1.474,-0.99905
+82,Female,N,Scientist,Sleep Apnea,34,-1.675,-2.771,-1.303,1.474,-0.99905
+83,Male,N,Teacher,None,35,-0.541,-0.258,-0.919,-0.221,-0.75182
+84,Male,N,Teacher,None,35,-0.541,-0.258,-0.919,-0.221,-0.75182
+85,Male,N,Software Engineer,None,35,0.467,0.579,0.042,-0.221,0.73160
+86,Female,N,Accountant,None,35,0.089,0.579,0.042,-0.786,0.11351
+87,Male,N,Engineer,None,35,0.089,0.579,0.042,-0.786,-1.12267
+88,Male,N,Engineer,None,35,0.089,0.579,0.042,-0.786,-1.12267
+89,Male,N,Engineer,None,35,0.215,0.579,0.042,-0.786,-1.12267
+90,Male,N,Engineer,None,35,0.215,0.579,0.042,-0.786,-1.12267
+91,Male,N,Engineer,None,35,0.215,0.579,0.042,-0.786,-1.12267
+92,Male,N,Engineer,None,35,0.215,0.579,0.042,-0.786,-1.12267
+93,Male,N,Software Engineer,None,35,0.467,0.579,0.042,-0.221,0.73160
+94,Male,N,Lawyer,Sleep Apnea,35,0.341,-0.258,0.042,-0.221,-2.17342
+95,Female,N,Accountant,Insomnia,36,0.089,0.579,0.042,-0.786,0.11351
+96,Female,N,Accountant,None,36,0.004,0.579,0.042,-0.786,0.11351
+97,Female,N,Accountant,None,36,0.004,0.579,0.042,-0.786,0.11351
+98,Female,N,Accountant,None,36,0.004,0.579,0.042,-0.786,0.11351
+99,Female,N,Teacher,None,36,0.004,0.579,0.042,-0.786,0.11351
+100,Female,N,Teacher,None,36,0.004,0.579,0.042,-0.786,0.11351
+101,Female,N,Teacher,None,36,0.089,0.579,0.042,-0.786,0.11351
+102,Female,N,Teacher,None,36,0.089,0.579,0.042,-0.786,0.11351
+103,Female,N,Teacher,None,36,0.089,0.579,0.042,-0.786,0.11351
+104,Male,N,Teacher,Sleep Apnea,36,-0.667,-1.934,-1.159,0.909,-1.24629
+105,Female,N,Teacher,Sleep Apnea,36,0.089,0.579,0.042,-0.786,0.11351
+106,Male,N,Teacher,Insomnia,36,-0.667,-1.934,-1.159,0.909,-1.24629
+107,Female,N,Nurse,None,37,-1.297,-1.096,-0.823,0.344,-1.61714
+108,Male,N,Engineer,None,37,0.845,0.579,0.522,-0.786,0.11351
+109,Male,N,Engineer,None,37,0.845,0.579,0.522,-0.786,0.11351
+110,Male,N,Lawyer,None,37,0.341,0.579,0.042,-0.221,0.73160
+111,Female,N,Accountant,None,37,0.089,0.579,0.042,-0.786,0.11351
+112,Male,N,Lawyer,None,37,0.341,0.579,0.042,-0.221,0.73160
+113,Female,N,Accountant,None,37,0.089,0.579,0.042,-0.786,0.11351
+114,Male,N,Lawyer,None,37,0.341,0.579,0.042,-0.221,0.73160
+115,Female,N,Accountant,None,37,0.089,0.579,0.042,-0.786,0.11351
+116,Female,N,Accountant,None,37,0.089,0.579,0.042,-0.786,0.11351
+117,Female,N,Accountant,None,37,0.089,0.579,0.042,-0.786,0.11351
+118,Female,N,Accountant,None,37,0.089,0.579,0.042,-0.786,0.11351
+119,Female,N,Accountant,None,37,0.089,0.579,0.042,-0.786,0.11351
+120,Female,N,Accountant,None,37,0.089,0.579,0.042,-0.786,0.11351
+121,Female,N,Accountant,None,37,0.089,0.579,0.042,-0.786,0.11351
+122,Female,N,Accountant,None,37,0.089,0.579,0.042,-0.786,0.11351
+123,Female,N,Accountant,None,37,0.089,0.579,0.042,-0.786,0.11351
+124,Female,N,Accountant,None,37,0.089,0.579,0.042,-0.786,0.11351
+125,Female,N,Accountant,None,37,0.089,0.579,0.042,-0.786,0.11351
+126,Female,N,Nurse,None,37,0.467,0.579,0.042,-0.786,0.73160
+127,Male,N,Lawyer,None,38,0.215,0.579,0.042,-0.221,0.73160
+128,Female,N,Accountant,None,38,-0.037,0.579,0.042,-0.786,0.11351
+129,Male,N,Lawyer,None,38,0.215,0.579,0.042,-0.221,0.73160
+130,Male,N,Lawyer,None,38,0.215,0.579,0.042,-0.221,0.73160
+131,Female,N,Accountant,None,38,-0.037,0.579,0.042,-0.786,0.11351
+132,Male,N,Lawyer,None,38,0.215,0.579,0.042,-0.221,0.73160
+133,Male,N,Lawyer,None,38,0.215,0.579,0.042,-0.221,0.73160
+134,Female,N,Accountant,None,38,-0.037,0.579,0.042,-0.786,0.11351
+135,Male,N,Lawyer,None,38,0.215,0.579,0.042,-0.221,0.73160
+136,Male,N,Lawyer,None,38,0.215,0.579,0.042,-0.221,0.73160
+137,Female,N,Accountant,None,38,-0.037,0.579,0.042,-0.786,0.11351
+138,Male,N,Lawyer,None,38,-0.037,0.579,0.042,-0.221,0.73160
+139,Female,N,Accountant,None,38,-0.037,0.579,0.042,-0.786,0.11351
+140,Male,N,Lawyer,None,38,-0.037,0.579,0.042,-0.221,0.73160
+141,Female,N,Accountant,None,38,-0.037,0.579,0.042,-0.786,0.11351
+142,Male,N,Lawyer,None,38,-0.037,0.579,0.042,-0.221,0.73160
+143,Female,N,Accountant,None,38,-0.037,0.579,0.042,-0.786,0.11351
+144,Female,N,Accountant,None,38,-0.037,0.579,0.042,-0.786,0.11351
+145,Male,N,Lawyer,Sleep Apnea,38,-0.037,0.579,0.042,-0.221,0.73160
+146,Female,N,Lawyer,Sleep Apnea,38,0.341,-0.258,0.042,-0.221,-2.17342
+147,Male,N,Lawyer,Insomnia,39,0.089,0.579,0.042,-0.221,0.73160
+148,Male,N,Engineer,Insomnia,39,-0.793,-1.934,-0.919,0.909,-1.74076
+149,Female,N,Lawyer,None,39,-0.289,-0.258,-0.439,0.344,-0.81362
+150,Female,N,Accountant,None,39,1.097,1.417,1.003,-1.351,0.42255
+151,Female,N,Accountant,None,39,1.097,1.417,1.003,-1.351,0.42255
+152,Male,N,Lawyer,None,39,0.089,0.579,0.042,-0.221,0.73160
+153,Male,N,Lawyer,None,39,0.089,0.579,0.042,-0.221,0.73160
+154,Male,N,Lawyer,None,39,0.089,0.579,0.042,-0.221,0.73160
+155,Male,N,Lawyer,None,39,0.089,0.579,0.042,-0.221,0.73160
+156,Male,N,Lawyer,None,39,0.089,0.579,0.042,-0.221,0.73160
+157,Male,N,Lawyer,None,39,0.089,0.579,0.042,-0.221,0.73160
+158,Male,N,Lawyer,None,39,0.089,0.579,0.042,-0.221,0.73160
+159,Male,N,Lawyer,None,39,0.089,0.579,0.042,-0.221,0.73160
+160,Male,N,Lawyer,None,39,0.089,0.579,0.042,-0.221,0.73160
+161,Male,N,Lawyer,None,39,0.089,0.579,0.042,-0.221,0.73160
+162,Female,N,Accountant,None,40,0.089,0.579,-0.198,0.344,0.29894
+163,Female,N,Accountant,None,40,0.089,0.579,-0.198,0.344,0.29894
+164,Male,N,Lawyer,None,40,0.971,0.579,1.483,-0.221,0.73160
+165,Male,N,Lawyer,None,40,0.971,0.579,1.483,-0.221,0.73160
+166,Male,N,Lawyer,Insomnia,41,0.593,0.579,1.483,-0.221,0.73160
+167,Male,N,Engineer,None,41,0.215,0.579,0.522,0.344,-0.38096
+168,Male,N,Lawyer,None,41,-0.037,-0.258,-0.198,0.344,-0.50458
+169,Male,N,Lawyer,None,41,-0.037,-0.258,-0.198,0.344,-0.50458
+170,Male,N,Lawyer,None,41,0.719,0.579,1.483,-0.221,0.73160
+171,Male,N,Lawyer,None,41,0.719,0.579,1.483,-0.221,0.73160
+172,Male,N,Lawyer,None,41,0.719,0.579,1.483,-0.221,0.73160
+173,Male,N,Lawyer,None,41,0.719,0.579,1.483,-0.221,0.73160
+174,Male,N,Lawyer,None,41,0.719,0.579,1.483,-0.221,0.73160
+175,Male,N,Lawyer,None,41,0.593,0.579,1.483,-0.221,0.73160
+176,Male,N,Lawyer,None,41,0.593,0.579,1.483,-0.221,0.73160
+177,Male,N,Lawyer,None,41,0.593,0.579,1.483,-0.221,0.73160
+178,Male,N,Salesperson,Insomnia,42,-0.793,-1.096,-0.679,0.909,-0.50458
+179,Male,N,Lawyer,None,42,0.845,0.579,1.483,-0.221,0.73160
+180,Male,N,Lawyer,None,42,0.845,0.579,1.483,-0.221,0.73160
+181,Male,N,Lawyer,None,42,0.845,0.579,1.483,-0.221,0.73160
+182,Male,N,Lawyer,None,42,0.845,0.579,1.483,-0.221,0.73160
+183,Male,N,Lawyer,None,42,0.845,0.579,1.483,-0.221,0.73160
+184,Male,N,Lawyer,None,42,0.845,0.579,1.483,-0.221,0.73160
+185,Female,N,Teacher,Sleep Apnea,42,-0.415,-1.096,-0.679,0.909,-1.12267
+186,Female,N,Teacher,Sleep Apnea,42,-0.415,-1.096,-0.679,0.909,-1.12267
+187,Female,N,Teacher,Insomnia,43,-0.541,-0.258,-0.679,-0.786,-0.50458
+188,Male,N,Salesperson,Insomnia,43,-1.045,-1.096,-0.679,0.909,-0.50458
+189,Female,N,Teacher,Insomnia,43,-0.541,-0.258,-0.679,-0.786,-0.50458
+190,Male,N,Salesperson,Insomnia,43,-0.793,-1.096,-0.679,0.909,-0.50458
+191,Female,N,Teacher,Insomnia,43,-0.541,-0.258,-0.679,-0.786,-0.50458
+192,Male,N,Salesperson,Insomnia,43,-0.919,-1.096,-0.679,0.909,-0.50458
+193,Male,N,Salesperson,Insomnia,43,-0.793,-1.096,-0.679,0.909,-0.50458
+194,Male,N,Salesperson,Insomnia,43,-0.793,-1.096,-0.679,0.909,-0.50458
+195,Male,N,Salesperson,Insomnia,43,-0.793,-1.096,-0.679,0.909,-0.50458
+196,Male,N,Salesperson,Insomnia,43,-0.793,-1.096,-0.679,0.909,-0.50458
+197,Male,N,Salesperson,Insomnia,43,-0.793,-1.096,-0.679,0.909,-0.50458
+198,Male,N,Salesperson,Insomnia,43,-0.793,-1.096,-0.679,0.909,-0.50458
+199,Male,N,Salesperson,Insomnia,43,-0.793,-1.096,-0.679,0.909,-0.50458
+200,Male,N,Salesperson,Insomnia,43,-0.793,-1.096,-0.679,0.909,-0.50458
+201,Male,N,Salesperson,Insomnia,43,-0.793,-1.096,-0.679,0.909,-0.50458
+202,Male,N,Engineer,Insomnia,43,0.845,0.579,1.483,-0.221,0.73160
+203,Male,N,Engineer,Insomnia,43,0.845,0.579,1.483,-0.221,0.73160
+204,Male,N,Engineer,None,43,-0.289,-1.096,-0.583,0.909,-0.01011
+205,Male,N,Engineer,None,43,0.593,0.579,0.763,-0.786,-0.01011
+206,Male,N,Engineer,None,43,0.719,0.579,1.483,-0.221,0.73160
+207,Male,N,Engineer,None,43,0.719,0.579,1.483,-0.221,0.73160
+208,Male,N,Engineer,None,43,0.719,0.579,1.483,-0.221,0.73160
+209,Male,N,Engineer,None,43,0.719,0.579,1.483,-0.221,0.73160
+210,Male,N,Engineer,None,43,0.845,0.579,1.483,-0.221,0.73160
+211,Male,N,Engineer,None,43,0.719,0.579,1.483,-0.221,0.73160
+212,Male,N,Engineer,None,43,0.845,0.579,1.483,-0.221,0.73160
+213,Male,N,Engineer,None,43,0.845,0.579,1.483,-0.221,0.73160
+214,Male,N,Engineer,None,43,0.845,0.579,1.483,-0.221,0.73160
+215,Male,N,Engineer,None,43,0.845,0.579,1.483,-0.221,0.73160
+216,Male,N,Engineer,None,43,0.845,0.579,1.483,-0.221,0.73160
+217,Male,N,Engineer,None,43,0.845,0.579,1.483,-0.221,0.73160
+218,Male,N,Engineer,None,43,0.845,0.579,1.483,-0.221,0.73160
+219,Male,N,Engineer,Sleep Apnea,43,0.845,0.579,1.483,-0.221,0.73160
+220,Male,N,Salesperson,Sleep Apnea,43,-0.793,-1.096,-0.679,0.909,-0.50458
+221,Female,N,Teacher,Insomnia,44,-0.667,-0.258,-0.679,-0.786,-0.50458
+222,Male,N,Salesperson,Insomnia,44,-0.919,-1.096,-0.679,0.909,-0.50458
+223,Male,N,Salesperson,Insomnia,44,-1.045,-1.096,-0.679,0.909,-0.50458
+224,Male,N,Salesperson,Insomnia,44,-0.919,-1.096,-0.679,0.909,-0.50458
+225,Female,N,Teacher,Insomnia,44,-0.667,-0.258,-0.679,-0.786,-0.50458
+226,Male,N,Salesperson,Insomnia,44,-1.045,-1.096,-0.679,0.909,-0.50458
+227,Female,N,Teacher,Insomnia,44,-0.667,-0.258,-0.679,-0.786,-0.50458
+228,Male,N,Salesperson,Insomnia,44,-1.045,-1.096,-0.679,0.909,-0.50458
+229,Female,N,Teacher,Insomnia,44,-0.667,-0.258,-0.679,-0.786,-0.50458
+230,Male,N,Salesperson,Insomnia,44,-1.045,-1.096,-0.679,0.909,-0.50458
+231,Female,N,Teacher,Insomnia,44,-0.667,-0.258,-0.679,-0.786,-0.50458
+232,Male,N,Salesperson,Insomnia,44,-1.045,-1.096,-0.679,0.909,-0.50458
+233,Female,N,Teacher,Insomnia,44,-0.667,-0.258,-0.679,-0.786,-0.50458
+234,Male,N,Salesperson,Insomnia,44,-1.045,-1.096,-0.679,0.909,-0.50458
+235,Female,N,Teacher,Insomnia,44,-0.667,-0.258,-0.679,-0.786,-0.50458
+236,Male,N,Salesperson,Insomnia,44,-1.045,-1.096,-0.679,0.909,-0.50458
+237,Male,N,Salesperson,Insomnia,44,-0.919,-1.096,-0.679,0.909,-0.50458
+238,Female,N,Teacher,Insomnia,44,-0.793,-0.258,-0.679,-0.786,-0.50458
+239,Male,N,Salesperson,Insomnia,44,-1.045,-1.096,-0.679,0.909,-0.50458
+240,Male,N,Salesperson,Insomnia,44,-0.919,-1.096,-0.679,0.909,-0.50458
+241,Female,N,Teacher,Insomnia,44,-0.793,-0.258,-0.679,-0.786,-0.50458
+242,Male,N,Salesperson,Insomnia,44,-1.045,-1.096,-0.679,0.909,-0.50458
+243,Male,N,Salesperson,Insomnia,44,-0.919,-1.096,-0.679,0.909,-0.50458
+244,Female,N,Teacher,Insomnia,44,-0.793,-0.258,-0.679,-0.786,-0.50458
+245,Male,N,Salesperson,Insomnia,44,-1.045,-1.096,-0.679,0.909,-0.50458
+246,Female,N,Teacher,Insomnia,44,-0.793,-0.258,-0.679,-0.786,-0.50458
+247,Male,N,Salesperson,Insomnia,44,-1.045,-1.096,-0.679,0.909,-0.50458
+248,Male,N,Engineer,Insomnia,44,-0.415,-0.258,-0.679,0.909,-1.12267
+249,Male,N,Salesperson,None,44,-0.919,-1.096,-0.679,0.909,-0.50458
+250,Male,N,Salesperson,None,44,-0.793,-1.096,-0.679,0.909,-0.50458
+251,Female,N,Teacher,Insomnia,45,-0.415,-0.258,-1.399,0.344,-0.50458
+252,Female,N,Teacher,Insomnia,45,-0.415,-0.258,-1.399,0.344,-0.50458
+253,Female,N,Teacher,Insomnia,45,-0.793,-0.258,-0.679,-0.786,-0.50458
+254,Female,N,Teacher,Insomnia,45,-0.793,-0.258,-0.679,-0.786,-0.50458
+255,Female,N,Teacher,Insomnia,45,-0.793,-0.258,-0.679,-0.786,-0.50458
+256,Female,N,Teacher,Insomnia,45,-0.793,-0.258,-0.679,-0.786,-0.50458
+257,Female,N,Teacher,Insomnia,45,-0.667,-0.258,-0.679,-0.786,-0.50458
+258,Female,N,Teacher,Insomnia,45,-0.667,-0.258,-0.679,-0.786,-0.50458
+259,Female,N,Teacher,Insomnia,45,-0.667,-0.258,-0.679,-0.786,-0.50458
+260,Female,N,Teacher,Insomnia,45,-0.667,-0.258,-0.679,-0.786,-0.50458
+261,Female,N,Teacher,Insomnia,45,-0.667,-0.258,-0.679,-0.786,-0.50458
+262,Female,N,Teacher,None,45,-0.667,-0.258,-0.679,-0.786,-0.50458
+263,Female,N,Teacher,None,45,-0.667,-0.258,-0.679,-0.786,-0.50458
+264,Female,N,Manager,None,45,-0.289,-0.258,-0.198,-0.221,-0.81362
+265,Male,N,Doctor,Insomnia,48,0.215,-0.258,0.282,-0.221,-2.04980
+266,Female,N,Nurse,Sleep Apnea,48,-1.549,-1.096,1.483,1.474,1.96778
+267,Male,N,Doctor,Insomnia,48,0.215,-0.258,0.282,-0.221,-2.04980
+268,Female,N,Nurse,None,49,-1.171,-1.096,1.483,1.474,1.96778
+269,Female,N,Nurse,Sleep Apnea,49,-1.423,-1.096,1.483,1.474,1.96778
+270,Female,N,Nurse,Sleep Apnea,49,-1.297,-1.096,1.483,1.474,1.96778
+271,Female,N,Nurse,Sleep Apnea,49,-1.297,-1.096,1.483,1.474,1.96778
+272,Female,N,Nurse,Sleep Apnea,49,-1.297,-1.096,1.483,1.474,1.96778
+273,Female,N,Nurse,Sleep Apnea,49,-1.297,-1.096,1.483,1.474,1.96778
+274,Female,N,Nurse,Sleep Apnea,49,-1.171,-1.096,1.483,1.474,1.96778
+275,Female,N,Nurse,Sleep Apnea,49,-1.171,-1.096,1.483,1.474,1.96778
+276,Female,N,Nurse,Sleep Apnea,49,-1.171,-1.096,1.483,1.474,1.96778
+277,Male,N,Doctor,Sleep Apnea,49,1.223,1.417,1.243,-1.351,-1.92619
+278,Male,N,Doctor,Sleep Apnea,49,1.223,1.417,1.243,-1.351,-1.92619
+279,Female,N,Nurse,Insomnia,50,-1.297,-1.096,1.483,1.474,1.96778
+280,Female,N,Engineer,None,50,1.475,1.417,-1.399,-1.351,-1.12267
+281,Female,N,Nurse,None,50,-1.423,-1.096,1.483,1.474,1.96778
+282,Female,N,Nurse,Sleep Apnea,50,-1.297,-1.096,1.483,1.474,1.96778
+283,Female,N,Nurse,Sleep Apnea,50,-1.423,-1.096,1.483,1.474,1.96778
+284,Female,N,Nurse,Sleep Apnea,50,-1.423,-1.096,1.483,1.474,1.96778
+285,Female,N,Nurse,Sleep Apnea,50,-1.423,-1.096,1.483,1.474,1.96778
+286,Female,N,Nurse,Sleep Apnea,50,-1.423,-1.096,1.483,1.474,1.96778
+287,Female,N,Nurse,Sleep Apnea,50,-1.423,-1.096,1.483,1.474,1.96778
+288,Female,N,Nurse,Sleep Apnea,50,-1.423,-1.096,1.483,1.474,1.96778
+289,Female,N,Nurse,Sleep Apnea,50,-1.423,-1.096,1.483,1.474,1.96778
+290,Female,N,Nurse,Sleep Apnea,50,-1.297,-1.096,1.483,1.474,1.96778
+291,Female,N,Nurse,Sleep Apnea,50,-1.423,-1.096,1.483,1.474,1.96778
+292,Female,N,Nurse,Sleep Apnea,50,-1.297,-1.096,1.483,1.474,1.96778
+293,Female,N,Nurse,Sleep Apnea,50,-1.297,-1.096,1.483,1.474,1.96778
+294,Female,N,Nurse,Sleep Apnea,50,-1.423,-1.096,1.483,1.474,1.96778
+295,Female,N,Nurse,Sleep Apnea,50,-1.297,-1.096,1.483,1.474,1.96778
+296,Female,N,Nurse,Sleep Apnea,50,-1.423,-1.096,1.483,1.474,1.96778
+297,Female,N,Nurse,Sleep Apnea,50,-1.297,-1.096,1.483,1.474,1.96778
+298,Female,N,Nurse,Sleep Apnea,50,-1.297,-1.096,1.483,1.474,1.96778
+299,Female,N,Engineer,None,51,1.727,1.417,-1.399,-1.351,-1.12267
+300,Female,N,Engineer,None,51,1.727,1.417,-1.399,-1.351,-1.12267
+301,Female,N,Engineer,None,51,1.727,1.417,-1.399,-1.351,-1.12267
+302,Female,N,Engineer,None,51,1.727,1.417,-1.399,-1.351,-1.12267
+303,Female,N,Nurse,None,51,-0.037,-0.258,-0.198,0.344,-0.50458
+304,Female,N,Nurse,Sleep Apnea,51,-1.423,-1.096,1.483,1.474,1.96778
+305,Female,N,Nurse,Sleep Apnea,51,-1.297,-1.096,1.483,1.474,1.96778
+306,Female,N,Nurse,Sleep Apnea,51,-1.297,-1.096,1.483,1.474,1.96778
+307,Female,N,Accountant,Insomnia,52,-0.793,-0.258,-0.679,0.909,-0.50458
+308,Female,N,Accountant,Insomnia,52,-0.793,-0.258,-0.679,0.909,-0.50458
+309,Female,N,Accountant,Insomnia,52,-0.667,-0.258,-0.679,0.909,-0.50458
+310,Female,N,Accountant,Insomnia,52,-0.667,-0.258,-0.679,0.909,-0.50458
+311,Female,N,Accountant,Insomnia,52,-0.667,-0.258,-0.679,0.909,-0.50458
+312,Female,N,Accountant,Insomnia,52,-0.667,-0.258,-0.679,0.909,-0.50458
+313,Female,N,Engineer,None,52,1.601,1.417,-1.399,-1.351,-1.12267
+314,Female,N,Engineer,None,52,1.601,1.417,-1.399,-1.351,-1.12267
+315,Female,N,Engineer,None,52,1.601,1.417,-1.399,-1.351,-1.12267
+316,Female,N,Engineer,Insomnia,53,1.475,1.417,-1.399,-1.351,-1.12267
+317,Female,N,Engineer,None,53,1.727,1.417,-1.399,-1.351,-1.12267
+318,Female,N,Engineer,None,53,1.727,1.417,-1.399,-1.351,-1.12267
+319,Female,N,Engineer,None,53,1.601,1.417,-1.399,-1.351,-1.12267
+320,Female,N,Engineer,None,53,1.601,1.417,-1.399,-1.351,-1.12267
+321,Female,N,Engineer,None,53,1.727,1.417,-1.399,-1.351,-1.12267
+322,Female,N,Engineer,None,53,1.601,1.417,-1.399,-1.351,-1.12267
+323,Female,N,Engineer,None,53,1.601,1.417,-1.399,-1.351,-1.12267
+324,Female,N,Engineer,None,53,1.727,1.417,-1.399,-1.351,-1.12267
+325,Female,N,Engineer,None,53,1.475,1.417,-1.399,-1.351,-1.12267
+326,Female,N,Engineer,None,53,1.727,1.417,-1.399,-1.351,-1.12267
+327,Female,N,Engineer,None,53,1.475,1.417,-1.399,-1.351,-1.12267
+328,Female,N,Engineer,None,53,1.727,1.417,-1.399,-1.351,-1.12267
+329,Female,N,Engineer,None,53,1.475,1.417,-1.399,-1.351,-1.12267
+330,Female,N,Engineer,None,53,1.727,1.417,-1.399,-1.351,-1.12267
+331,Female,N,Engineer,None,53,1.727,1.417,-1.399,-1.351,-1.12267
+332,Female,N,Engineer,None,53,1.601,1.417,-1.399,-1.351,-1.12267
+333,Female,N,Engineer,None,54,1.601,1.417,-1.399,-1.351,-1.12267
+334,Female,N,Engineer,None,54,1.601,1.417,-1.399,-1.351,-1.12267
+335,Female,N,Engineer,None,54,1.601,1.417,-1.399,-1.351,-1.12267
+336,Female,N,Engineer,None,54,1.601,1.417,-1.399,-1.351,-1.12267
+337,Female,N,Engineer,None,54,1.601,1.417,-1.399,-1.351,-1.12267
+338,Female,N,Engineer,None,54,1.601,1.417,-1.399,-1.351,-1.12267
+339,Female,N,Engineer,None,54,1.727,1.417,-1.399,-1.351,-1.12267
+340,Female,N,Nurse,Sleep Apnea,55,1.223,1.417,0.763,-0.786,-1.12267
+341,Female,N,Nurse,Sleep Apnea,55,1.223,1.417,0.763,-0.786,-1.12267
+342,Female,N,Doctor,None,56,1.349,1.417,1.483,-1.351,1.96778
+343,Female,N,Doctor,None,56,1.349,1.417,1.483,-1.351,1.96778
+344,Female,N,Nurse,None,57,1.223,1.417,0.763,-1.351,0.11351
+345,Female,N,Nurse,Sleep Apnea,57,1.349,1.417,0.763,-1.351,0.11351
+346,Female,N,Nurse,Sleep Apnea,57,1.349,1.417,0.763,-1.351,0.11351
+347,Female,N,Nurse,Sleep Apnea,57,1.349,1.417,0.763,-1.351,0.11351
+348,Female,N,Nurse,Sleep Apnea,57,1.349,1.417,0.763,-1.351,0.11351
+349,Female,N,Nurse,Sleep Apnea,57,1.349,1.417,0.763,-1.351,0.11351
+350,Female,N,Nurse,Sleep Apnea,57,1.223,1.417,0.763,-1.351,0.11351
+351,Female,N,Nurse,Sleep Apnea,57,1.223,1.417,0.763,-1.351,0.11351
+352,Female,N,Nurse,Sleep Apnea,57,1.223,1.417,0.763,-1.351,0.11351
+353,Female,N,Nurse,Sleep Apnea,58,1.097,1.417,0.763,-1.351,0.11351
+354,Female,N,Nurse,Sleep Apnea,58,1.097,1.417,0.763,-1.351,0.11351
+355,Female,N,Nurse,Sleep Apnea,58,1.097,1.417,0.763,-1.351,0.11351
+356,Female,N,Nurse,Sleep Apnea,58,1.097,1.417,0.763,-1.351,0.11351
+357,Female,N,Nurse,Sleep Apnea,58,1.097,1.417,0.763,-1.351,0.11351
+358,Female,N,Nurse,Sleep Apnea,58,1.097,1.417,0.763,-1.351,0.11351
+359,Female,N,Nurse,None,59,1.097,1.417,0.763,-1.351,0.11351
+360,Female,N,Nurse,None,59,1.223,1.417,0.763,-1.351,0.11351
+362,Female,N,Nurse,Sleep Apnea,59,1.349,1.417,0.763,-1.351,0.11351
+363,Female,N,Nurse,Sleep Apnea,59,1.349,1.417,0.763,-1.351,0.11351
+364,Female,N,Nurse,Sleep Apnea,59,1.349,1.417,0.763,-1.351,0.11351
+365,Female,N,Nurse,Sleep Apnea,59,1.097,1.417,0.763,-1.351,0.11351
+366,Female,N,Nurse,Sleep Apnea,59,1.097,1.417,0.763,-1.351,0.11351
+367,Female,N,Nurse,Sleep Apnea,59,1.223,1.417,0.763,-1.351,0.11351
+368,Female,N,Nurse,Sleep Apnea,59,1.097,1.417,0.763,-1.351,0.11351
+369,Female,N,Nurse,Sleep Apnea,59,1.223,1.417,0.763,-1.351,0.11351
+370,Female,N,Nurse,Sleep Apnea,59,1.223,1.417,0.763,-1.351,0.11351
+371,Female,N,Nurse,Sleep Apnea,59,1.097,1.417,0.763,-1.351,0.11351
+372,Female,N,Nurse,Sleep Apnea,59,1.223,1.417,0.763,-1.351,0.11351
+373,Female,N,Nurse,Sleep Apnea,59,1.223,1.417,0.763,-1.351,0.11351
+374,Female,N,Nurse,Sleep Apnea,59,1.223,1.417,0.763,-1.351,0.11351
